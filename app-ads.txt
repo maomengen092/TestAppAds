@@ -1,0 +1,2 @@
+# Test app-ads.txt
+example.com, 12345678, DIRECT
